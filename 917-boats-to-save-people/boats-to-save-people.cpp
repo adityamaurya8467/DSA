@@ -7,14 +7,10 @@ public:
         sort(people.begin(), people.end());
         while(i <= j){
             if(people[i] + people[j] <= limit){
-                boat++;
                 i++;
-                j--;
             }
-            else {
-                boat++;
-                j--;
-            }
+            boat++;
+            j--;
         }
         return boat;
     }
